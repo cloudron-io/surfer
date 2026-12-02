@@ -1,4 +1,4 @@
-FROM cloudron/node-base:24-20261021@sha256:7435d8aca138ce01cfca4cd7ec05683223b8f5d7198c9abdaaefa1b6ba14b4c6
+FROM cloudron/node-base:24-20261202@sha256:68a3c20110324a7512fb3f297412f872efc5844700fa7d8b53693ed968741528
 
 RUN mkdir -p /app/code
 WORKDIR /app/code
