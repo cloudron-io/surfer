@@ -462,3 +462,6 @@
 [7.5.0]
 * Stream request bodies so deploys over 100MB are accepted
 
+[7.5.1]
+* Update surfer to 4477072
+
