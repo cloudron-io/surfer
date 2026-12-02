@@ -9,7 +9,7 @@ RUN apt-get update && \
 
 # SURFER_COMMIT is a reference for renovate when building from master. The pipeline always builds from the branch it is run on
 # renovate: datasource=git-refs packageName=https://git.cloudron.io/apps/surfer branch=master
-ARG SURFER_COMMIT=bfb9f889aeb20031feb2eba59412d3328692f15b
+ARG SURFER_COMMIT=4477072f2c20ee8b0f019e1c568b0cd4eade15ad
 
 COPY . /app/code/
 
