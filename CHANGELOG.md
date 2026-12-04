@@ -465,3 +465,6 @@
 [7.5.1]
 * Update surfer to 4477072
 
+[7.5.2]
+* Update surfer to 48880ce
+
