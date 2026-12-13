@@ -22,7 +22,7 @@
   "streamRequestBody": true,
   "manifestVersion": 2,
   "multiDomain": true,
-  "website": "https://git.cloudron.io/cloudron/surfer",
+  "website": "https://www.cloudron.io/apps/surfer/",
   "documentationUrl": "https://docs.cloudron.io/apps/surfer",
   "forumUrl": "https://forum.cloudron.io/category/28/surfer",
   "contactEmail": "support@cloudron.io",
