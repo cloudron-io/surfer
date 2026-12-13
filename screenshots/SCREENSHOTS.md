@@ -112,7 +112,7 @@ The seed creates:
 - Default, docs, and handbook.
 - On Default: `index.html`, `style.css`, `404.html`, and `images/` with the four fixture files below. `images/` has no index file, so the public shot lists it.
 - A few text files on docs and handbook, so those sites are not empty directories. The shots stay on Default.
-- File mtimes exactly N days before the seed run, so the Modified column reads `2 days ago`, `5 days ago`, `1 week ago`, and `2 weeks ago`.
+- File mtimes exactly N days before the seed run, so the Modified column reads `2 days ago`, `5 days ago`, `last week`, and `2 weeks ago`. `prettyDate` uses `numeric: 'auto'`, so 8 days ago is `last week`.
 - Six history rows. The Who column is stored on the row. It does not follow the logged-in account.
 - Settings: folder listing on, title `Handbook`, index `index.html`, access restriction Public, no password.
 - The favicon copied from `screenshots/fixtures/favicon.png`.
@@ -137,7 +137,7 @@ The sidebar lists sites in `publicDir` order: Default, docs, handbook. Default s
 
 | File | Modified | Notes |
 |---|---|---|
-| `coast.jpg` | 8 days ago (`1 week ago`) | `screenshots/fixtures/images/coast.jpg` |
+| `coast.jpg` | 8 days ago (`last week`) | `screenshots/fixtures/images/coast.jpg` |
 | `cover.png` | 2 days ago | Selected. Preview shows the picture. `screenshots/fixtures/images/cover.png` |
 | `diagram.png` | 14 days ago (`2 weeks ago`) | `screenshots/fixtures/images/diagram.png` |
 | `mark.svg` | 5 days ago | `screenshots/fixtures/images/mark.svg` |

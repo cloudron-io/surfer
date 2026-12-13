@@ -44,9 +44,10 @@
     }
   },
   "mediaLinks": [
-    "https://screenshots.cloudron.io/io.cloudron.surfer/img01.png",
-    "https://screenshots.cloudron.io/io.cloudron.surfer/img02.png",
-    "https://screenshots.cloudron.io/io.cloudron.surfer/img03.png"
+    "https://screenshots.cloudron.io/io.cloudron.surfer/files.png",
+    "https://screenshots.cloudron.io/io.cloudron.surfer/history.png",
+    "https://screenshots.cloudron.io/io.cloudron.surfer/settings.png",
+    "https://screenshots.cloudron.io/io.cloudron.surfer/public.png"
   ],
   "changelog": "file://CHANGELOG.md",
   "postInstallMessage": "file://POSTINSTALL.md"

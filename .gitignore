@@ -24,6 +24,7 @@ pnpm-debug.log*
 *.sw?
 
 /files
+/data
 /.deploy
 .config.json
 /db.sqlite
