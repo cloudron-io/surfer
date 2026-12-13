@@ -31,4 +31,4 @@ pnpm-debug.log*
 /db.sqlite-wal
 /db.sqlite-shm
 .users.json
-favicon.png
+/favicon.png
