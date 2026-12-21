@@ -32,7 +32,7 @@
   "license": "AGPL-3.0-only",
   "repository": {
     "type": "git",
-    "url": "https://git.cloudron.io/cloudron/surfer.git",
+    "url": "https://git.cloudron.io/apps/surfer",
     "directory": "cli"
   }
 }
