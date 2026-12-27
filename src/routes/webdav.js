@@ -4,17 +4,31 @@ import webdav from 'webdav-server';
 import auth from '../auth.js';
 import sites from '../sites.js';
 
+// The per-site filesystem is not mounted in the WebDAVServer, only its SiteFileSystem wrapper is.
+// Internal operations such as _delete and _move resolve their full path through the server,
+// which fails for an unmounted filesystem, so resolve paths relative to the wrapper's root.
+class SitePhysicalFileSystem extends webdav.v2.PhysicalFileSystem {
+    getFullPath(ctx, _path, _callback) {
+        const path = !_path || typeof _path === 'function' ? undefined : new webdav.v2.Path(_path);
+        const callback = _callback ? _callback : _path;
+        const resolveError = path && path.resolve();
+        if (resolveError) return callback(resolveError);
+        callback(null, path || new webdav.v2.Path('/'));
+    }
+}
+
 class SiteFileSystem extends webdav.v2.FileSystem {
-    constructor() {
+    constructor(currentRoot = sites.currentRoot) {
         super(null);
+        this.currentRoot = currentRoot;
         this.byRoot = new Map();
     }
 
     filesystem() {
-        const root = sites.currentRoot();
+        const root = this.currentRoot();
         let filesystem = this.byRoot.get(root);
         if (!filesystem) {
-            filesystem = new webdav.v2.PhysicalFileSystem(root);
+            filesystem = new SitePhysicalFileSystem(root);
             this.byRoot.set(root, filesystem);
         }
         return filesystem;
@@ -50,4 +64,5 @@ function install(app) {
     });
 }
 
+export { SiteFileSystem };
 export default { install };
