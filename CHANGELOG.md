@@ -468,3 +468,7 @@
 [7.5.2]
 * Update surfer to 48880ce
 
+[7.6.0]
+* Fix webdav delete crash
+* Replace webdav-server node module with inhouse webdav surfer from cubby app
+
