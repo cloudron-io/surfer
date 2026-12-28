@@ -462,11 +462,20 @@ async function onDelete(items) {
   changes.announce([path.value]);
 }
 
+function renameSelection(entry) {
+  const name = entry.fileName;
+  const dot = name.lastIndexOf('.');
+  const end = entry.isDirectory || dot <= 0 || dot === name.length - 1 ? name.length : dot;
+
+  return { start: 0, end: end };
+}
+
 async function onRenameRequested(entry) {
   const newFileName = await inputDialog.value.prompt({
     message: 'New filename',
     modal: false,
     value: entry.fileName,
+    selection: renameSelection(entry),
     confirmStyle: 'success',
     confirmLabel: 'Rename',
     rejectLabel: 'Cancel',
