@@ -30,7 +30,6 @@
     "ejs": "^7.0.2",
     "multiparty": "^4.3.1",
     "tar": "^7.5.22",
-    "webdav-server": "^2.6.3",
     "yauzl": "^3.4.0"
   },
   "devDependencies": {
