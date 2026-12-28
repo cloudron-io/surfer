@@ -623,6 +623,10 @@ onMounted(loadProfile);
   margin-bottom: 12px;
 }
 
+.deploy-field:last-child {
+  margin-bottom: 0;
+}
+
 .deploy-field-label {
   font-size: 14px;
 }
