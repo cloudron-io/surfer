@@ -388,10 +388,10 @@ onMounted(loadProfile);
       </div>
     </div>
     <Dialog ref="addDeployDialog" title="Add site" confirm-label="Create" reject-label="Cancel" confirm-style="success" reject-style="secondary" :confirm-busy="creatingDeploy" @confirm="onCreateDeploy">
-      <label class="deploy-field">
-        <span>Site name</span>
-        <TextInput ref="siteNameInput" v-model="siteName" placeholder="alpha" @keydown.enter="onCreateDeploy"/>
-      </label>
+      <div class="deploy-field">
+        <label class="deploy-field-label" for="site-name">Site name</label>
+        <TextInput id="site-name" ref="siteNameInput" v-model="siteName" placeholder="alpha" @keydown.enter="onCreateDeploy"/>
+      </div>
       <div class="deploy-field">
         <label class="deploy-field-label" for="site-domain">Site domain</label>
         <TextInput id="site-domain" v-model="siteDomain" placeholder="alpha.example.com" :class="{ 'has-error': siteError }" @update:model-value="siteError = ''" @keydown.enter="onCreateDeploy"/>
@@ -400,10 +400,10 @@ onMounted(loadProfile);
       </div>
     </Dialog>
     <Dialog ref="editDialog" title="Edit site" confirm-label="Save" reject-label="Cancel" confirm-style="success" reject-style="secondary" :confirm-busy="editing" @confirm="onEdit">
-      <label class="deploy-field">
-        <span>Site name</span>
-        <TextInput ref="editNameInput" v-model="editName" placeholder="alpha" :class="{ 'has-error': editError }" @update:model-value="editError = ''" @keydown.enter="onEdit"/>
-      </label>
+      <div class="deploy-field">
+        <label class="deploy-field-label" for="edit-name">Site name</label>
+        <TextInput id="edit-name" ref="editNameInput" v-model="editName" placeholder="alpha" :class="{ 'has-error': editError }" @update:model-value="editError = ''" @keydown.enter="onEdit"/>
+      </div>
       <div class="deploy-field">
         <label class="deploy-field-label" for="edit-domain">Site domain</label>
         <TextInput id="edit-domain" v-model="editDomain" placeholder="alpha.example.com" :class="{ 'has-error': editError }" @update:model-value="editError = ''" @keydown.enter="onEdit"/>
@@ -629,6 +629,7 @@ onMounted(loadProfile);
 
 .deploy-field-label {
   font-size: 14px;
+  margin: 0;
 }
 
 .deploy-hint {
